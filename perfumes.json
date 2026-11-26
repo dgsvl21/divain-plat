@@ -2965,7 +2965,7 @@
   },
   {
     "divain": "DIVAIN-436",
-    "name": "Altahir",
+    "name": "Althaïr",
     "brand": "Parfums De Marly",
     "gender": "Man"
   },
@@ -6256,5 +6256,23 @@
     "name": "Torino21",
     "brand": "Xerjoff",
     "gender": "Unisex"
+  },
+  {
+    "divain": "DIVAIN-1136",
+    "name": "La Vie Est Belle L'Elixir Very Cherry ",
+    "brand": "Lancôme",
+    "gender": "Woman"
+  },
+  {
+    "divain": "DIVAIN-1138",
+    "name": "Boujee Kitty Caramel Milk 22",
+    "brand": "Kayali",
+    "gender": "Woman"
+  },
+  {
+    "divain": "DIVAIN-1330",
+    "name": "Vendetta Uomo",
+    "brand": "Valentino",
+    "gender": "Man"
   }
 ] 
